@@ -1,0 +1,23 @@
+import { FaArrowRight } from "react-icons/fa";
+
+export default function Header() {
+  return (
+    <header id="header">
+      <nav className="navbar">
+        <a href="#" className="logo">
+          Edu<span className="logo-accent">Vision</span>
+        </a>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#join-us">Contact</a></li>
+        </ul>
+        <div className="account">
+          <a href="#">Login</a>
+          <a href="#join-us" className="btn-join">Join Us <FaArrowRight /></a>
+        </div>
+      </nav>
+    </header>
+  );
+}
